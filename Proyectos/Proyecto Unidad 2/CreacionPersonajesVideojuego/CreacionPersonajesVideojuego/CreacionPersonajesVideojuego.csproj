@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90D071B9-C400-4395-AABA-84120750EB4B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CreacionPersonajesVideojuego</RootNamespace>
+    <AssemblyName>CreacionPersonajesVideojuego</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CrearPersonaje.cs" />
+    <Compile Include="FabricasConcretas\FabricaPersonajeFuturista.cs" />
+    <Compile Include="FabricasConcretas\FabricaPersonajeMedieval.cs" />
+    <Compile Include="FabricasConcretas\FabricaPersonajeModerno.cs" />
+    <Compile Include="FormsCreacionPersonajes\CrearPersonajeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormsCreacionPersonajes\CrearPersonajeForm.Designer.cs">
+      <DependentUpon>CrearPersonajeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IFabricaPersonajes.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MostrarDatosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MostrarDatosForm.Designer.cs">
+      <DependentUpon>MostrarDatosForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PersonajeSingleton.cs" />
+    <Compile Include="ProductosAbstractos\Arma.cs" />
+    <Compile Include="ProductosAbstractos\Armadura.cs" />
+    <Compile Include="ProductosAbstractos\Habilidad.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ArmaduraCamuflaje.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ArmaduraCuero.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ArmaduraDiamante.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ArmaduraEnergia.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ArmaduraMetal.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\CascoVisor.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\ChalecoAntibalas.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\EscudoRedondo.cs" />
+    <Compile Include="ProductosConcretos\Armaduras\TrajeTactico.cs" />
+    <Compile Include="ProductosConcretos\Armas\Arco.cs" />
+    <Compile Include="ProductosConcretos\Armas\ArmaDeFuego.cs" />
+    <Compile Include="ProductosConcretos\Armas\ArmaEnergia.cs" />
+    <Compile Include="ProductosConcretos\Armas\ArmaLaser.cs" />
+    <Compile Include="ProductosConcretos\Armas\Dron.cs" />
+    <Compile Include="ProductosConcretos\Armas\Hacha.cs" />
+    <Compile Include="ProductosConcretos\Armas\Katana.cs" />
+    <Compile Include="ProductosConcretos\Armas\PistolaSemiautomatica.cs" />
+    <Compile Include="ProductosConcretos\Armas\Revolver.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\CuracionRapida.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\DisparoPreciso.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\EstocadaRapida.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\GolpeFuerza.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\RayoEnergia.cs" />
+    <Compile Include="ProductosConcretos\Habilidades\RegeneracionRapida.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PrototiposRazas\Alienigena.cs" />
+    <Compile Include="PrototiposRazas\Angel.cs" />
+    <Compile Include="PrototiposRazas\Cyborg.cs" />
+    <Compile Include="PrototiposRazas\Demonio.cs" />
+    <Compile Include="PrototiposRazas\Elfo.cs" />
+    <Compile Include="PrototiposRazas\Humano.cs" />
+    <Compile Include="PrototiposRazas\Mutante.cs" />
+    <Compile Include="PrototiposRazas\Triton.cs" />
+    <Compile Include="PrototiposRazas\Vampiro.cs" />
+    <Compile Include="SeleccionarPersonaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeleccionarPersonaje.Designer.cs">
+      <DependentUpon>SeleccionarPersonaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TipoRaza.cs" />
+    <EmbeddedResource Include="FormsCreacionPersonajes\CrearPersonajeForm.resx">
+      <DependentUpon>CrearPersonajeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MostrarDatosForm.resx">
+      <DependentUpon>MostrarDatosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SeleccionarPersonaje.resx">
+      <DependentUpon>SeleccionarPersonaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Medieval1_processed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Medieval1_processed %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Moderno_processed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\futurista_processed.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

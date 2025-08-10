@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+
+    <link rel="stylesheet" href="estilos_tictactoe.css">
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+
+    <div id="menu-juego" class="menu-juego">
+        <h2>Selecciona una opción</h2>
+        <div class="botones-menu" id="botones-menu">
+            <button class="botones-menu-individual" id="jugador-vs-jugador">Jugador Vs Jugador</button>
+            <button class="botones-menu-individual" id="jugador-vs-maquina">Jugador Vs Máquina</button>
+            <button class="botones-menu-individual" id="regresar">Regresar</button>
+            <button class="botones-menu-individual" id="salir">Salir</button>
+        </div>
+    </div>
+    <div id="contenedor-tablero" class="contenedor-tablero">
+        <p id="movimientos" class="movimientos"></p>
+        <div id="tablero" class="tablero">
+            <div class="celda" data-index="0" id="celda1"></div>
+            <div class="celda" data-index="1"></div>
+            <div class="celda" data-index="2"></div>
+            <div class="celda" data-index="3"></div>
+            <div class="celda" data-index="4"></div>
+            <div class="celda" data-index="5"></div>
+            <div class="celda" data-index="6"></div>
+            <div class="celda" data-index="7"></div>
+            <div class="celda" data-index="8"></div>
+        </div>
+        <div id="botones" class="botones">
+            <button class="botones-juego" id="regresar2">Regresar</button>
+            <button class="botones-juego" id="reiniciar">Reiniciar Juego</button>
+            <button class="botones-juego" id="salir2">Salir</button>
+        </div>
+
+        <p id="turno-jugador">Turno: Jugador 1 (X)</p>
+    </div>
+
+    <script src="../Controlador/tictactoe.js"></script>
+</body>
+</html>

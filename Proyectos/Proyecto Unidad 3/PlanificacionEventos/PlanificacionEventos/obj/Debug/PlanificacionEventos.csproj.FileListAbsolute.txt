@@ -1,0 +1,81 @@
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe.config
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.pdb
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.AssemblyReference.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormVentanaMenu.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Properties.Resources.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.GenerateResource.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.exe
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.pdb
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.Fonts.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Planific.CC10236D.Up2Date
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Interop.WMPLib.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.ResolveComReference.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\en\PlanificacionEventos.resources.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\es\PlanificacionEventos.resources.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.en.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.es.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\en\PlanificacionEventos.resources.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\es\PlanificacionEventos.resources.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.es.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe.config
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\es\PlanificacionEventos.resources.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\en\PlanificacionEventos.resources.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Interop.WMPLib.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.ResolveComReference.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormVentanaMenu.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Properties.Resources.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.es.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.en.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.es.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\es\PlanificacionEventos.resources.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\en\PlanificacionEventos.resources.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Planific.CC10236D.Up2Date
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCrearEvento.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCatering.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormEventosPendientes.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCatering.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCrearEvento.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormEventosPendientes.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe.config
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.exe
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\PlanificacionEventos.pdb
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\es\PlanificacionEventos.resources.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\en\PlanificacionEventos.resources.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\bin\Debug\MetroFramework.Fonts.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.AssemblyReference.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Interop.WMPLib.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.ResolveComReference.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCatering.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormCrearEvento.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormEventosPendientes.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormVentanaMenu.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Properties.Resources.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.FormConfiguracion.es.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.en.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.Idioma.Strings.es.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.GenerateResource.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.csproj.CoreCompileInputs.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\es\PlanificacionEventos.resources.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\en\PlanificacionEventos.resources.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\Planific.CC10236D.Up2Date
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.exe
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\PlanificacionEventos\PlanificacionEventos\obj\Debug\PlanificacionEventos.pdb

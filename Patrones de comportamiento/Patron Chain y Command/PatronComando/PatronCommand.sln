@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PatronCommand", "PatronCommand\PatronCommand.csproj", "{356A7A19-BD63-4090-B600-A8D47ACD2B96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PatronChain", "..\PatronCadenaResponsabilidad\PatronChain\PatronChain.csproj", "{18D20E4C-24A7-449D-97CF-32D0A629AD09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{356A7A19-BD63-4090-B600-A8D47ACD2B96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{356A7A19-BD63-4090-B600-A8D47ACD2B96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{356A7A19-BD63-4090-B600-A8D47ACD2B96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{356A7A19-BD63-4090-B600-A8D47ACD2B96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18D20E4C-24A7-449D-97CF-32D0A629AD09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18D20E4C-24A7-449D-97CF-32D0A629AD09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18D20E4C-24A7-449D-97CF-32D0A629AD09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18D20E4C-24A7-449D-97CF-32D0A629AD09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

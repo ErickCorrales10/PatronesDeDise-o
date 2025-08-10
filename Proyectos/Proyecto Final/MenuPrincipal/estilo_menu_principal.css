@@ -1,0 +1,184 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: black;
+    height: 100vh;
+    background-image: url('../Assets/fondo.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 0;
+    position: relative;
+}
+
+.contenedor-menu {
+    position: absolute;
+    top: 200px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.botones-juegos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.boton-juego {
+    width: 150px;
+    padding: 5px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+#btn-tictactoe {
+    background-color: lime;
+    font-weight: bold;
+}
+
+#btn-tictactoe:hover {
+    background-color: darkgreen;
+    color: white;
+}
+
+#btn-snake {
+    background-color: rgb(23, 99, 206);
+    font-weight: bold;
+    color: white;
+}
+
+#btn-snake:hover {
+    background-color: rgb(6, 125, 172);
+    color: black;
+}
+
+#btn-memorama {
+    background-color: yellow;
+    font-weight: bold;
+    color: blue;
+}
+
+#btn-memorama:hover {
+    background-color: rgb(165, 165, 9);
+    color: white;
+}
+
+#btn-pong {
+    background-color: gray;
+    font-weight: bold;
+    color: white;
+}
+
+#btn-pong:hover {
+    background-color: lightgray;
+    color: black;
+}
+
+#btn-breakout {
+    background-color: orange;
+    font-weight: bold;
+    color: black;
+}
+
+#btn-breakout:hover {
+    background-color: rgb(147, 98, 6);
+    color: white;
+}
+
+#btn-salir {
+    background-color: red;
+    font-weight: bold;
+    color: white;
+}
+
+#btn-salir:hover {
+    background-color: darkred;
+    color: white;
+}
+
+.header {
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    color: white;
+    width: 150px;
+}
+
+#info-usuario {
+    display: flex;
+    font-size: 8px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#nombre-usuario {
+    margin-right: 15px;
+    font-size: 12px;
+}
+
+.btn-menu {
+    background-image: url('../Assets/menu.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.menu-opciones {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 10px;
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: solid 1px red;
+}
+
+.menu-opciones ul {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.menu-opciones ul li {
+    padding: 10px;
+}
+
+.menu-opciones ul li a {
+    text-decoration: none;
+    color: black;   
+}
+
+.menu-opciones ul li:hover {
+    background-color: #f4f4f4;
+}
+
+/* Mostrar el menú cuando se activa */
+.menu-opciones.show {
+    display: block;
+}
+
+/* Ocultar el menú cuando se desactiva */
+.menu-opciones.hide {
+    display: none;
+}

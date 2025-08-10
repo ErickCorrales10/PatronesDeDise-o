@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4FD30A5E-DDD5-427E-BEB9-2E537D3ACF56}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PlanificacionEventos</RootNamespace>
+    <AssemblyName>PlanificacionEventos</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MetroFramework, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.RunTime.1.2.0.3\lib\net40-Client\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.Design.1.2.0.3\lib\net40\MetroFramework.Design.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts, Version=1.2.0.3, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroFramework.Fonts.1.2.0.3\lib\net40\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Audio\MusicaFondo.cs" />
+    <Compile Include="Configuracion\FormConfiguracion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuracion\FormConfiguracion.Designer.cs">
+      <DependentUpon>FormConfiguracion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrearEvento\Catering\FormCatering.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CrearEvento\Catering\FormCatering.Designer.cs">
+      <DependentUpon>FormCatering.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrearEvento\FormCrearEvento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CrearEvento\FormCrearEvento.Designer.cs">
+      <DependentUpon>FormCrearEvento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrearEvento\InformacionEvento.cs" />
+    <Compile Include="CrearEvento\Producto.cs" />
+    <Compile Include="EventosPendientes\FormEventosPendientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EventosPendientes\FormEventosPendientes.Designer.cs">
+      <DependentUpon>FormEventosPendientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVentanaMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVentanaMenu.Designer.cs">
+      <DependentUpon>FormVentanaMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Idioma\Idioma.cs" />
+    <Compile Include="Patrones\Composite\Actividad.cs" />
+    <Compile Include="Patrones\Composite\Evento.cs" />
+    <Compile Include="Patrones\Decorator\DecoradorActividad.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\AlbumFotos.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\DecoracionFloralPremium.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\DecoracionTematica.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\EfectosEspeciales.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\IluminacionDecorativa.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\IluminacionRomantica.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\LibroCondolencias.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\MusicaViolinPiano.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\ArreglosFloralesAdicionales.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\MusicaVivo.cs" />
+    <Compile Include="Patrones\Decorator\Decoradores\PastelPersonalizado.cs" />
+    <Compile Include="Patrones\IComponente.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tema\Tema.cs" />
+    <EmbeddedResource Include="Configuracion\FormConfiguracion.es.resx">
+      <DependentUpon>FormConfiguracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuracion\FormConfiguracion.resx">
+      <DependentUpon>FormConfiguracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrearEvento\Catering\FormCatering.resx">
+      <DependentUpon>FormCatering.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrearEvento\FormCrearEvento.resx">
+      <DependentUpon>FormCrearEvento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EventosPendientes\FormEventosPendientes.resx">
+      <DependentUpon>FormEventosPendientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVentanaMenu.resx">
+      <DependentUpon>FormVentanaMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Idioma\Strings.en.resx" />
+    <EmbeddedResource Include="Idioma\Strings.es.resx" />
+    <EmbeddedResource Include="Idioma\Strings.resx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\formMenu.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondoMenu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MetroFramework.txt" />
+    <None Include="Resources\catering.ico" />
+    <None Include="Resources\formConfiguration.ico" />
+    <None Include="Resources\serviciosEventos.ico" />
+    <None Include="Resources\reciboEvento.ico" />
+    <None Include="Resources\historialEvento.ico" />
+    <None Include="Resources\eventoProgramado.ico" />
+    <None Include="Resources\costoEvento.ico" />
+    <None Include="Resources\cancelarEvento.ico" />
+    <None Include="Resources\administrarEvento.ico" />
+    <None Include="Resources\crearEvento.ico" />
+    <None Include="Resources\fondo.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

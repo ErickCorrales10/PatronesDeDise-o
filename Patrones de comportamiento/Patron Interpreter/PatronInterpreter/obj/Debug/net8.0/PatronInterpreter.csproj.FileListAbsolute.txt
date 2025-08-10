@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\bin\Debug\net8.0\PatronInterpreter.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\bin\Debug\net8.0\PatronInterpreter.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\bin\Debug\net8.0\PatronInterpreter.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\bin\Debug\net8.0\PatronInterpreter.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\bin\Debug\net8.0\PatronInterpreter.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\refint\PatronInterpreter.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\PatronInterpreter.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Interpreter\PatronInterpreter\obj\Debug\net8.0\ref\PatronInterpreter.dll

@@ -1,0 +1,14 @@
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\bin\Debug\net8.0\PiscinaDeObjetos.exe
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\bin\Debug\net8.0\PiscinaDeObjetos.deps.json
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\bin\Debug\net8.0\PiscinaDeObjetos.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\bin\Debug\net8.0\PiscinaDeObjetos.dll
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\bin\Debug\net8.0\PiscinaDeObjetos.pdb
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.dll
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\refint\PiscinaDeObjetos.dll
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.pdb
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\PiscinaDeObjetos.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patron Piscina de objetos\PiscinaDeObjetos\obj\Debug\net8.0\ref\PiscinaDeObjetos.dll

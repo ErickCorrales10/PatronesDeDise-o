@@ -1,0 +1,29 @@
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\bin\Debug\net8.0\PatronBridge.exe
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\bin\Debug\net8.0\PatronBridge.deps.json
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\bin\Debug\net8.0\PatronBridge.runtimeconfig.json
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\bin\Debug\net8.0\PatronBridge.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\bin\Debug\net8.0\PatronBridge.pdb
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.AssemblyInfoInputs.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.AssemblyInfo.cs
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.csproj.CoreCompileInputs.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\refint\PatronBridge.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.pdb
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\PatronBridge.genruntimeconfig.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Bridge\PatronBridge\obj\Debug\net8.0\ref\PatronBridge.dll
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\bin\Debug\net8.0\PatronBridge.exe
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\bin\Debug\net8.0\PatronBridge.deps.json
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\bin\Debug\net8.0\PatronBridge.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\bin\Debug\net8.0\PatronBridge.dll
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\bin\Debug\net8.0\PatronBridge.pdb
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.sourcelink.json
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.dll
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\refint\PatronBridge.dll
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.pdb
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\PatronBridge.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patron Bridge\C#\PatronBridge\obj\Debug\net8.0\ref\PatronBridge.dll

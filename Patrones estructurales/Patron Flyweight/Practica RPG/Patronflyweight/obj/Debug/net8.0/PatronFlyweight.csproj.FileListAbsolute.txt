@@ -1,0 +1,60 @@
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.deps.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.runtimeconfig.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.AssemblyInfo.cs
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.sourcelink.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\refint\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.genruntimeconfig.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\PatronFlyweight\obj\Debug\net8.0\ref\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.deps.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.runtimeconfig.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfo.cs
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.sourcelink.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\refint\Patronflyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.genruntimeconfig.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\ref\Patronflyweight.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.exe
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.deps.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.sourcelink.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\refint\Patronflyweight.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\ref\Patronflyweight.dll
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.exe
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.deps.json
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.runtimeconfig.json
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.dll
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\bin\Debug\net8.0\Patronflyweight.pdb
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.GeneratedMSBuildEditorConfig.editorconfig
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfoInputs.cache
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.AssemblyInfo.cs
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.csproj.CoreCompileInputs.cache
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.sourcelink.json
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.dll
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\refint\Patronflyweight.dll
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.pdb
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\Patronflyweight.genruntimeconfig.cache
+E:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\Practica RPG\Patronflyweight\obj\Debug\net8.0\ref\Patronflyweight.dll

@@ -1,0 +1,44 @@
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.exe
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.deps.json
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.runtimeconfig.json
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.pdb
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfoInputs.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfo.cs
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.csproj.CoreCompileInputs.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\refint\PatronDecorator.dll
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.pdb
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.genruntimeconfig.cache
+C:\Users\LAB-DSC-ITT\Desktop\Patron Decorator\PatronDecorator\obj\Debug\net8.0\ref\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.exe
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.deps.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\bin\Debug\net8.0\PatronDecorator.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.sourcelink.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\refint\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\PatronDecorator.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\PatronDecorator\obj\Debug\net8.0\ref\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\bin\Debug\net8.0\PatronDecorator.exe
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\bin\Debug\net8.0\PatronDecorator.deps.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\bin\Debug\net8.0\PatronDecorator.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\bin\Debug\net8.0\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\bin\Debug\net8.0\PatronDecorator.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.sourcelink.json
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\refint\PatronDecorator.dll
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.pdb
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\PatronDecorator.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patrones estructurales\Patron Decorator\Ejemplo Profesora\PatronDecorator\obj\Debug\net8.0\ref\PatronDecorator.dll

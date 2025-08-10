@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{811D9DD6-3951-4478-8E69-BC07C5F4596B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>NivelesVideojuego</RootNamespace>
+    <AssemblyName>NivelesVideojuego</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Audiio\Audio.cs" />
+    <Compile Include="CrearNivel\Decorator\Decoradores\Tamaño.cs" />
+    <Compile Include="CrearNivel\Decorator\ElementoDecorador.cs" />
+    <Compile Include="CrearNivel\FormCrearNivel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CrearNivel\FormCrearNivel.Designer.cs">
+      <DependentUpon>FormCrearNivel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrearNivel\Composite\IElementoMapa.cs" />
+    <Compile Include="CrearNivel\Composite\ObjetoMapa.cs" />
+    <Compile Include="CrearNivel\Composite\Terreno.cs" />
+    <Compile Include="FormNiveles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormNiveles.Designer.cs">
+      <DependentUpon>FormNiveles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuracion\FormConfiguraciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuracion\FormConfiguraciones.Designer.cs">
+      <DependentUpon>FormConfiguraciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="CrearNivel\FormCrearNivel.resx">
+      <DependentUpon>FormCrearNivel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNiveles.resx">
+      <DependentUpon>FormNiveles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuracion\FormConfiguraciones.resx">
+      <DependentUpon>FormConfiguraciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1392986003-612x612.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\war-8801681_640.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\smoke-3063151_1280.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armor_soldier_ninja_avatar_wheel_war_warrior_helm_game_icon_262426.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon1.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1492608037-13-setting-configure-repair-support-optimization-google_83381.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondoConfiguracion.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="MediaPlayer">
+      <Guid>{22D6F304-B0F6-11D0-94AB-0080C74C7E95}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\landscape.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alien.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\angel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chango.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\duende.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\enemigo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\espadachin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\desierto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\piedra.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cactus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fuerza.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\monedaOro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bosque.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cueva.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\montaña.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pantano.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tundra.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

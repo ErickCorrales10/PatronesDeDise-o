@@ -1,0 +1,15 @@
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.deps.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.runtimeconfig.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\bin\Debug\net8.0\PatronFlyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.AssemblyInfo.cs
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.sourcelink.json
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\refint\PatronFlyweight.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\PatronFlyweight.genruntimeconfig.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones estructurales\Patron Flyweight\EjemploPractica\PatronFlyweight\obj\Debug\net8.0\ref\PatronFlyweight.dll

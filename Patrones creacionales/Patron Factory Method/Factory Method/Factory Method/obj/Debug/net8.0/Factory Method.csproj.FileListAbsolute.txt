@@ -1,0 +1,14 @@
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.GeneratedMSBuildEditorConfig.editorconfig
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.AssemblyInfoInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.AssemblyInfo.cs
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\bin\Debug\net8.0\Factory Method.exe
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\bin\Debug\net8.0\Factory Method.deps.json
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\bin\Debug\net8.0\Factory Method.runtimeconfig.json
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\bin\Debug\net8.0\Factory Method.dll
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\bin\Debug\net8.0\Factory Method.pdb
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.dll
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\refint\Factory Method.dll
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.pdb
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\Factory Method.genruntimeconfig.cache
+D:\Material_dia\Patrones de diseño\Patron Factory Method\Factory Method\Factory Method\obj\Debug\net8.0\ref\Factory Method.dll

@@ -1,0 +1,55 @@
+Tic Tac Toe (Tres en línea)
+Patrones de Diseño:
+Singleton: Garantiza que solo haya una instancia del juego (por ejemplo, para controlar el estado global del juego).
+Strategy: Permite definir diferentes estrategias para los jugadores, como IA para el segundo jugador (estrategias para hacer jugadas).
+Decorator: Agrega funcionalidad adicional al juego sin modificar el código original. Por ejemplo, agregar funcionalidad para mostrar mensajes o animaciones después de cada jugada.
+MVC: Separa la lógica del juego (Modelo), la presentación del juego (Vista) y la gestión de eventos (Controlador). El Modelo gestiona el estado del tablero, la Vista muestra el tablero y el Controlador gestiona la interacción del usuario.
+
+
+2. Snake
+Patrones de Diseño:
+Factory Method: Crea diferentes tipos de objetos dentro del juego, como la comida (puedes hacerla variar en tipo y color) o las partes de la serpiente.
+Observer: Permite que las vistas se actualicen cuando el estado de la serpiente cambia, como cuando la serpiente crece o colisiona.
+Composite: Puede usarse para representar la serpiente como una colección de partes (cada segmento de la serpiente podría ser un objeto de la misma clase) o el tablero del juego.
+MVC: Separa la lógica de movimiento de la serpiente, la presentación en pantalla y el control de entradas del jugador.
+
+
+3. Memorama (Juego de cartas de memoria)
+Patrones de Diseño:
+Prototype: Permite crear copias de las cartas y sus configuraciones sin tener que crearlas desde cero cada vez. Ideal para generar nuevas cartas con características similares.
+State: Cambia el estado del juego según el progreso del jugador (por ejemplo, el juego puede estar en modo "espera", "jugando" o "finalizado").
+Flyweight: Optimiza el uso de memoria, especialmente cuando hay muchas cartas similares, haciendo que compartan información común para no duplicarla.
+Capas: Separa las distintas funcionalidades del juego: la capa de presentación (mostrar cartas), la capa lógica (gestionar emparejamientos y puntajes) y la capa de datos (almacenar puntajes y configuraciones del juego).
+
+
+Resumen del Proyecto:
+El proyecto consiste en una aplicación de escritorio basada en Electron y Node.js que incluye cinco minijuegos sencillos con el objetivo principal de aplicar patrones de diseño en programación. Cada minijuego se implementará utilizando distintos patrones de diseño, tanto estructurales, de comportamiento, creacionales y arquitectónicos, para demostrar su aplicabilidad y mejorar la calidad del código, su mantenimiento y escalabilidad.
+
+Objetivo Principal:
+
+Desarrollar una serie de juegos sencillos (Tic Tac Toe, Snake, Memorama, Pong y Breakout) utilizando patrones de diseño como Singleton, Strategy, Factory Method, Observer, entre otros.
+Aplicar patrones de arquitectura como MVC y Capas para estructurar adecuadamente la aplicación y garantizar una separación clara de responsabilidades.
+Funcionalidad Adicional:
+
+El proyecto incluirá una base de datos para manejar la autenticación de usuarios (inicio de sesión) y guardar los mejores puntajes de los jugadores, lo que aportará un nivel de persistencia y competitividad al juego.
+La interfaz de usuario (UI) se construirá con tecnologías adecuadas para aplicaciones de escritorio, brindando una experiencia interactiva y atractiva.
+Tecnologías a Utilizar:
+Frontend (Interfaz de Usuario):
+Electron:
+Utilizado para crear aplicaciones de escritorio multiplataforma utilizando tecnologías web (HTML, CSS y JavaScript). Esto permite crear una interfaz moderna y con capacidad de integración con el sistema operativo.
+
+HTML, CSS y JavaScript:
+Usados para el diseño y desarrollo de la interfaz de usuario, manejando las interacciones, animaciones y la lógica básica de los minijuegos.
+
+Backend (Lógica y Base de Datos):
+Node.js:
+Utilizado para manejar la lógica del servidor, especialmente para gestionar la base de datos, la autenticación de usuarios y la persistencia de puntajes en los minijuegos.
+
+Express.js (opcional):
+Usado para facilitar el manejo de rutas y servidores en Node.js, en caso de que se necesite gestionar algún tipo de API REST para la base de datos.
+
+Base de Datos:
+Dependiendo de las necesidades, podrías usar SQLite, MongoDB o MySQL para almacenar la información de los usuarios, como nombre de usuario, contraseña y puntajes. SQLite puede ser una buena opción por ser ligera y fácil de integrar en una aplicación de escritorio.
+
+Patrones de Diseño Aplicados:
+Cada uno de los cinco juegos aplicará diferentes patrones de diseño para resolver diversos problemas de software. Los patrones seleccionados incluyen creacionales (para la creación de objetos), estructurales (para organizar clases y objetos), de comportamiento (para gestionar interacciones entre objetos) y arquitectónicos (para estructurar la aplicación en capas o mediante MVC).

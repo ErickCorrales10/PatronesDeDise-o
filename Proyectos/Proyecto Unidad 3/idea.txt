@@ -1,0 +1,37 @@
+Sistema de planificación de eventos con actividades y recursos
+Problema: En la planificación de un evento (como una conferencia o boda), las actividades se pueden dividir en tareas menores y cada tarea puede requerir recursos específicos.
+
+Patrón Composite: El patrón Composite puede ayudarte a organizar las actividades y tareas de forma jerárquica, permitiendo que todo el evento (con sus múltiples actividades y recursos) sea tratado como una unidad.
+Patrón Decorator: Usando el patrón Decorator, podrías agregar recursos adicionales o características especiales a cada actividad, como música en vivo, catering o servicios adicionales, sin alterar la estructura básica de la actividad.
+
+Sistema de planificación de eventos con actividades y recursos
+Descripción general del problema:
+En la planificación de un evento (como una conferencia, boda o fiesta), los organizadores deben gestionar una serie de actividades que se dividen en tareas menores, y cada tarea puede necesitar recursos específicos como personal, equipos, lugares, catering, música, etc. Además, a lo largo de la planificación, pueden surgir cambios, como la necesidad de añadir nuevos recursos o características adicionales a las actividades.
+
+Este sistema debe ser flexible y permitir tanto la organización jerárquica de las actividades como la adición de nuevos recursos o características adicionales a las tareas sin complicar la estructura básica.
+
+Solución usando patrones estructurales:
+Patrón Composite:
+El patrón Composite es perfecto para organizar las actividades y tareas de un evento de manera jerárquica. Esto permitirá tratar un evento completo como una unidad, mientras se pueden manejar las actividades y tareas de forma individual, como si fueran todos objetos similares.
+
+Estructura jerárquica: El evento principal puede ser un composite que contiene múltiples actividades (como charlas, comidas, presentaciones, etc.). Cada actividad puede contener múltiples tareas (como la organización de la sala, la instalación del equipo, la disposición de las mesas, etc.).
+
+Unificación: Con el patrón Composite, tanto el evento como las actividades o tareas pueden ser tratados de la misma manera, lo que permite aplicar las mismas operaciones sobre el evento completo (por ejemplo, verificar el progreso, asignar recursos, calcular costos) y también sobre las actividades individuales.
+
+Implementación:
+
+Componente base (interface): Definir una interfaz común para todos los elementos del evento (el evento, actividades, tareas). Esta interfaz puede tener métodos como asignar_recurso(), calcular_costo(), obtener_detalles().
+Componentes concretos: La clase Evento es un composite que contiene una lista de Actividad, que a su vez puede contener una lista de Tarea. Cada una de estas clases puede implementar los métodos definidos en la interfaz.
+Métodos comunes: Por ejemplo, un método asignar_recurso() puede ser llamado desde el evento para asignar recursos de manera recursiva a todas las actividades o tareas contenidas dentro de él.
+Patrón Decorator:
+El patrón Decorator permite añadir características adicionales a las actividades o tareas, como música en vivo, catering, o servicios especiales, sin alterar la estructura básica de las clases de las actividades o tareas.
+
+Extensión de funcionalidades: Supón que cada actividad básica (como "disposición de la sala") tiene ciertos recursos predeterminados (por ejemplo, mesas, sillas, decoración básica). Si se desea agregar algo como "música en vivo" o "servicio de catering", el patrón Decorator permite agregar estos servicios a la actividad sin cambiar la clase base de la actividad.
+
+Flexibilidad: Este patrón también permite que diferentes actividades tengan diferentes decoradores. Una actividad puede tener un servicio de catering y otra puede tener música en vivo, todo sin modificar la estructura básica de las actividades.
+
+Implementación:
+
+Clase base: Una clase base Actividad puede tener propiedades como nombre, descripcion y recursos básicos.
+Decoradores: Cada tipo de recurso adicional se implementa como un decorador. Por ejemplo, CateringDecorator, MusicaEnVivoDecorator, FotografiaDecorator agregan características adicionales a la actividad.
+Métodos comunes: Un método como obtener_detalles() puede ser decorado para incluir los detalles del servicio adicional, sin alterar la clase Actividad.

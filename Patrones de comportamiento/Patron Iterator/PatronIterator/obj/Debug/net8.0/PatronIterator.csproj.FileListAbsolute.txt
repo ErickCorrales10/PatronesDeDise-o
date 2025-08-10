@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\bin\Debug\net8.0\PatronIterator.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\bin\Debug\net8.0\PatronIterator.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\bin\Debug\net8.0\PatronIterator.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\bin\Debug\net8.0\PatronIterator.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\bin\Debug\net8.0\PatronIterator.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\refint\PatronIterator.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\PatronIterator.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Iterator\PatronIterator\obj\Debug\net8.0\ref\PatronIterator.dll

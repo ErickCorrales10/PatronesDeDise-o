@@ -1,0 +1,125 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: #0b4f7a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+h1 {
+    color: #333;
+    margin-top: 20px;
+}
+
+.tablero {
+    position: absolute;
+    top: 1px;
+    display: grid;
+    grid-template-columns: repeat(6, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 5px auto;
+}
+
+.carta {
+    width: 100px;
+    height: 100px;
+    border: solid 2px black;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s;
+}
+
+.carta:hover {
+    transform: scale(1.1);
+}
+
+.carta.oculta {
+    background-color: #2982ee;
+    background-image: none;
+}
+
+.carta.mostrada {
+    background-image: none;
+}
+
+.contenedor-tiempo {
+    display: none;
+    position: absolute;
+    top: 470px;
+    left: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+}
+
+.botones-menu {
+    position: absolute;
+    top: 470px;
+    right: 220px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px;
+}
+
+.botones-menu-individual {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+/* Botón para regresar */
+#regresar {
+    background-color: #08c017;
+    color: black;
+}
+
+#regresar:hover {
+    background-color: #077a0d;
+}
+
+/* Botón para salir de la aplicación */
+#salir {
+    background-color: red;
+    color: white;
+}
+
+#salir:hover {
+    background-color: darkred;
+}
+
+/* Botón para iniciar con el juego */
+#iniciar {
+    background-color: rgb(9, 139, 190);
+    color: white;
+}
+
+#iniciar:hover {
+    background-color: rgb(2, 107, 152);
+}
+
+/* Reloj para el timepo del juego */
+#tiempo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin: 10px 0;
+}

@@ -1,0 +1,30 @@
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\refint\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\ref\PatronComposite.dll
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.exe
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.deps.json
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.runtimeconfig.json
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.dll
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\bin\Debug\net8.0\PatronComposite.pdb
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.GeneratedMSBuildEditorConfig.editorconfig
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfoInputs.cache
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfo.cs
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.csproj.CoreCompileInputs.cache
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.sourcelink.json
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.dll
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\refint\PatronComposite.dll
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.pdb
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\PatronComposite.genruntimeconfig.cache
+E:\Material_dia\Patrones de diseño\Patron Composite\Practica Patron Composite\PatronComposite\obj\Debug\net8.0\ref\PatronComposite.dll

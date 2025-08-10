@@ -1,0 +1,30 @@
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\bin\Debug\net8.0\PatronMemento.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\bin\Debug\net8.0\PatronMemento.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\bin\Debug\net8.0\PatronMemento.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\bin\Debug\net8.0\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\bin\Debug\net8.0\PatronMemento.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\refint\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\PatronMemento.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\PatronMemento\PatronMemento\obj\Debug\net8.0\ref\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\bin\Debug\net8.0\PatronMemento.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\bin\Debug\net8.0\PatronMemento.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\bin\Debug\net8.0\PatronMemento.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\bin\Debug\net8.0\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\bin\Debug\net8.0\PatronMemento.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\refint\PatronMemento.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\PatronMemento.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patrones de comportamiento\Patron Memento y Observer\Patron Memento\PatronMemento\obj\Debug\net8.0\ref\PatronMemento.dll

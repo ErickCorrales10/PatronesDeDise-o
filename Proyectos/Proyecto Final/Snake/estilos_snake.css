@@ -1,0 +1,88 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(41, 2, 2);
+    position: relative;
+}
+
+#canvas {
+    border: solid 2px white;
+    display: block;
+    margin: auto;
+    background-color: rgb(129, 121, 121);
+}
+
+.botones-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px;
+}
+
+.botones-menu-individual {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+/* Botón para regresar */
+#regresar {
+    background-color: #08c017;
+    color: black;
+}
+
+#regresar:hover {
+    background-color: #077a0d;
+}
+
+/* Botón para salir de la aplicación */
+#salir {
+    background-color: red;
+    color: white;
+}
+
+#salir:hover {
+    background-color: darkred;
+}
+
+#iniciar {
+    background-color: rgb(9, 139, 190);
+    color: white;
+}
+
+#iniciar:hover {
+    background-color: rgb(2, 107, 152);
+}
+
+/* Botón para parar */
+#parar {
+    display: none;
+    background-color: rgb(9, 139, 190);
+    color: white;
+}
+
+#parar:hover {
+    background-color: rgb(2, 107, 152);
+}
+
+/* Estilo del puntaje */
+
+.contenedor-puntaje {
+    position: absolute;
+    top: 450px;
+}
+
+#puntaje {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\bin\Debug\net8.0\PatronComposite.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\bin\Debug\net8.0\PatronComposite.deps.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\bin\Debug\net8.0\PatronComposite.runtimeconfig.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\bin\Debug\net8.0\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\bin\Debug\net8.0\PatronComposite.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.sourcelink.json
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\refint\PatronComposite.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\PatronComposite.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Patron Composite\EjemploProfesora\PatronComposite\obj\Debug\net8.0\ref\PatronComposite.dll

@@ -1,0 +1,69 @@
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe.config
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormNiveles.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.Properties.Resources.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe.config
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormNiveles.resources
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.Properties.Resources.resources
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.exe
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.pdb
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormConfiguraciones.resources
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.MediaPlayer.dll
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.ResolveComReference.cache
+C:\Users\DELL\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.WMPLib.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe.config
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.MediaPlayer.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.WMPLib.dll
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.ResolveComReference.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormNiveles.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormConfiguraciones.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.Properties.Resources.resources
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.exe
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.pdb
+C:\Users\HP\Desktop\Materias Tec\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormCrearNivel.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe.config
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.pdb
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.AssemblyReference.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.MediaPlayer.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.WMPLib.dll
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.ResolveComReference.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormCrearNivel.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormNiveles.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormConfiguraciones.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.Properties.Resources.resources
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.GenerateResource.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.CoreCompileInputs.cache
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.exe
+E:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.pdb
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe.config
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.exe
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\bin\Debug\NivelesVideojuego.pdb
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.AssemblyReference.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.MediaPlayer.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\Interop.WMPLib.dll
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.ResolveComReference.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormCrearNivel.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormNiveles.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.FormConfiguraciones.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.Properties.Resources.resources
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.GenerateResource.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.csproj.CoreCompileInputs.cache
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.exe
+D:\Material_dia\Patrones de diseño\Proyectos\Proyecto Unidad 3\NivelesVideojuego\NivelesVideojuego\obj\Debug\NivelesVideojuego.pdb
